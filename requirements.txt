@@ -1,0 +1,7 @@
+dipy==1.12.1
+nibabel
+networkx
+matplotlib
+pandas
+scipy
+jupyter
